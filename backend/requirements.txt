@@ -1,0 +1,9 @@
+fastapi 
+uvicorn
+langchain
+langchain-huggingface
+langchain_openai
+huggingface_hub
+pydantic
+pydantic-settings
+python-dotenv
